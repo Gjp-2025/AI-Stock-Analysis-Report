@@ -21,6 +21,7 @@ AI Stock is a professional platform dedicated to providing deep stock insights p
 ### <a id="us-market-en"></a>🇺🇸 US Stock Market
 
 - [Tempus AI, Inc. (TEM)](#report-tem-en)
+- [BigBear.ai Holdings, Inc. (BBAI)](#report-bbai-en)
 
 ---
 
@@ -91,6 +92,59 @@ This report is for reference only. The information provided is based on publicly
 **【Compliance Statement】**
 This report strictly complies with relevant laws and regulations. All analysis is based on publicly available information. Any price ranges, ratings, or recommendations mentioned in the report are for analytical reference only and do not constitute specific buy or sell guidance. Investors should make independent investment decisions based on their own circumstances and bear the corresponding investment risks.
 
+### <a id="report-bbai-en"></a>BigBear.ai Holdings, Inc. (BBAI) Stock Analysis Report
+
+_Report Date: November 12, 2025_
+
+**COMPANY INFORMATION**
+
+- **Sector**: Technology
+- **Industry**: Information Technology Services
+- **Company Profile**: BigBear.ai Holdings, Inc. provides artificial intelligence and machine learning for decision support. The company operates through two segments, Cyber & Engineering and Analytics, offering high-end technology and management consulting services focused on cloud engineering, cybersecurity, and big data analytics solutions.
+
+**SHORT-TERM TRADING (Day Trading)**
+
+- **Technical Recommendation**: SELL
+- **Short news**: Stock showing significant volatility with recent sharp decline from $6.17 to $6.06 range, following earlier surge from Q3 earnings and Ask Sage acquisition announcement
+- **Entry Price**: 6.05
+- **Stop-Loss**: 6.25
+- **Target/Exit Price**: 5.80
+- **Risk-reward ratio**: 0.8
+- **Trading Rationale**: Technical analysis shows the stock has broken below key support levels after a sharp decline from the $6.17-$6.20 range. The 1-minute candles indicate sustained selling pressure with multiple lower highs and lower lows. Current price action suggests continued downside momentum toward the $5.80 support level.
+
+**LONG-TERM INVESTMENT (1+ Years)**
+
+- **Investment Recommendation**: AVOID
+- **Investment rating**: 35/100
+- **Current Dividend Yield**: 0%
+- **Expected Annual Return**: -15% to +25%
+- **P/E Ratio**: N/A (negative earnings)
+- **Key Strengths**:
+  - Strong positioning in defense-AI sector with 'mini-Palantir' potential
+  - Recent Ask Sage acquisition viewed as transformative for defense ambitions
+  - Strong market performance with 244% 52-week return
+  - Growing revenue base in AI/ML services
+  - Multiple analyst 'Buy' ratings with $7-$8 price targets
+- **Key Risks**:
+  - Consistent negative earnings and operating losses
+  - High debt levels and negative cash flow from operations
+  - Significant goodwill impairment charges ($70.6M in Q2 2025)
+  - High volatility with beta of 3.21
+  - Negative ROE (-161.4%) and ROA (-106.1%)
+- **Investment Rationale**: While BBAI shows promise in the growing AI/defense sector and has strong analyst sentiment following recent acquisitions, the fundamental financial metrics remain deeply concerning. The company continues to report significant losses, negative cash flow, and substantial goodwill impairments. The high volatility (beta 3.21) and negative profitability metrics make this a speculative investment suitable only for risk-tolerant investors. The potential upside exists if the company can successfully execute its growth strategy and achieve profitability, but current financials suggest substantial execution risk.
+
+**OVERALL ASSESSMENT**
+
+- **Risk Level**: HIGH
+- **Time Horizon Preference**: SHORT-TERM
+- **Final Summary**: BBAI presents a classic high-risk, high-potential investment scenario. For short-term traders, current technical weakness suggests selling opportunities with defined risk management. For long-term investors, the combination of strong sector positioning and transformative acquisitions is offset by deeply concerning financial fundamentals including persistent losses, negative cash flow, and high volatility. The stock is best suited for speculative, risk-tolerant investors who can withstand significant price swings while waiting for the company's growth strategy to potentially materialize into sustainable profitability.
+
+**【Disclaimer】**
+This report is for reference only. The information provided is based on publicly available financial data and market research and does not constitute investment advice. This report does not consider the financial situation, risk tolerance, or investment objectives of any individual investor and therefore cannot be considered personalized investment advice. Investment involves risk; please invest with caution.
+
+**【Compliance Statement】**
+This report strictly complies with relevant laws and regulations. All analysis is based on publicly available information. Any price ranges, ratings, or recommendations mentioned in the report are for analytical reference only and do not constitute specific buy or sell guidance. Investors should make independent investment decisions based on their own circumstances and bear the corresponding investment risks.
+
 ---
 
 # <a id="中文版"></a>AI Stock - AI 股票分析报告
@@ -112,6 +166,7 @@ AI Stock 是一个专业的股票深度洞察平台，利用人工智能技术�
 ### <a id="us-market-zh"></a>🇺🇸 美国股市
 
 - [Tempus AI, Inc. (TEM)](#report-tem-zh)
+- [BigBear.ai Holdings, Inc. (BBAI)](#report-bbai-zh)
 
 ---
 
@@ -181,6 +236,59 @@ _报告日期：2025 年 11 月 11 日_
 
 **【合规声明】**
 本报告严格遵守相关法律法规，所有分析均基于公开可获取的信息。报告中提及的任何价格区间、评级或建议仅供分析参考，不构成具体的买卖指导。投资者应根据自身情况独立做出投资决策，并承担相应的投资风险。
+
+### <a id="report-bbai-zh"></a>BigBear.ai Holdings, Inc. (BBAI) 股票分析报告
+
+_报告日期：2025 年 11 月 12 日_
+
+**公司信息**
+
+- **板块**: 科技 (Technology)
+- **行业**: 信息技术服务
+- **公司简介**: BigBear.ai Holdings, Inc. 提供用于决策支持的人工智能和机器学习技术。公司通过两个部门运营：网络安全与工程 (Cyber & Engineering) 和数据分析 (Analytics)，提供专注于云工程、网络安全和大数据分析解决方案的高端技术和管理咨询服务。
+
+**短期交易 (日间交易)**
+
+- **技术面建议**: 卖出 (SELL)
+- **短期新闻**: 股价表现出剧烈波动，在 Q3 财报及 Ask Sage 收购公告引发的一轮激增后，近期出现大幅回调，从 6.17 美元跌至 6.06 美元区间。
+- **入场价格**: 6.05
+- **止损价格**: 6.25
+- **目标/退出价格**: 5.80
+- **风险回报比**: 0.8
+- **交易逻辑**: 技术分析显示股价在从 6.17-6.20 美元范围大幅下跌后，已跌破关键支撑位。1 分钟 K 线显示持续的卖盘压力，呈现多个低点下移和高点下移。当前的视图预示着下行势头将持续趋向 5.80 美元的支撑水平。
+
+**长期投资 (1 年以上)**
+
+- **投资建议**: 规避 (AVOID)
+- **投资评分**: 35/100
+- **当前股息率**: 0%
+- **预期年化收益率**: -15% 至 +25%
+- **市盈率 (P/E)**: N/A (盈利为负)
+- **核心优势**:
+  - 在国防 AI 领域定位强劲，具有“小 Palantir”的发展潜力
+  - 最近对 Ask Sage 的收购被视为国防领域雄心的转型之举
+  - 市场表现强劲，52 周回报率达 244%
+  - AI/ML 服务领域的营收基数持续增长
+  - 获得多位分析师“买入”评级，目标价在 7-8 美元之间
+- **核心风险**:
+  - 持续的负收益和运营亏损
+  - 高负债水平且经营活动现金流为负
+  - 巨额商誉减值损失（2025 年 Q2 达 7,060 万美元）
+  - 高波动性，贝塔系数 (Beta) 为 3.21
+  - 净资产收益率 (ROE) 和总资产收益率 (ROA) 均为极低负值 (-161.4% / -106.1%)
+- **投资逻辑**: 虽然 BBAI 在不断增长的 AI/国防领域表现出前景，且在近期收购后分析师情绪乐观，但其基本面财务指标仍处于深度令人担忧的状态。公司持续报告重大亏损、负现金流和大量商誉减值。高波动性（Beta 为 3.21）和负盈利指标使其成为一项仅适合具有极高风险承受能力投资者的投机性投资。如果公司能成功执行其增长战略并实现盈利，则存在潜在的上行空间，但目前的财报数据预示着巨大的执行风险。
+
+**综合评估**
+
+- **风险维度**: 高风险
+- **时间偏好**: 短期
+- **最终总结**: BBAI 呈现出典型的“高风险、高潜力”投资场景。对于短期交易者，当前的技术面疲软暗示了在明确风控的前提下存在放空机会。对于长期投资者，其强劲的赛道地位和转型收购优势被持续亏损、负现金流和高波动性等严峻的基本面问题所抵消。该股最适合投机型、高风险承受能力的投资者，这些投资者能够在等待公司增长战略转化为可持续盈利的过程中，承受巨大的股价剧烈震荡。
+
+**【免责声明】**
+本报告仅供参考。所提供的信息基于公开的财务数据和市场研究，不构成投资建议。本报告未考虑任何个人投资者的财务状况、风险承受能力或投资目标，因此不能被视为个性化的投资决策建议。投资有风险，入市需谨慎。
+
+**【合规声明】**
+本报告严格遵守相关法律法规，所有分析均基于公开可获取的信息。报告中提及的身价区间、评级或建议仅供分析参考，不构成具体的买卖指导。投资者应根据自身情况独立做出投资决策，并承担相应的投资风险。
 
 ---
 
